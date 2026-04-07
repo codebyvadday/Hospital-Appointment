@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import appointmentImg from "./assets/images.png";
+//import Images from "./assets/images.png";
+
 export default function Apartment() {
   const [appointments, setAppointments] = useState([]);
   const [title, setTitle] = useState("");
@@ -77,7 +78,7 @@ export default function Apartment() {
 
           <div className="apt-img-side">
             <img
-              src={appointmentImg}
+              src="./Image/Images.png"
               alt="Appointment"
               className="apt-illustration"
             />
